@@ -1,0 +1,70 @@
+:root{
+  --bg:#0b0f1a;
+  --surface:#0f172a;
+  --card:#111c33;
+  --border:#22304d;
+  --text:#e2e8f0;
+  --muted:#94a3b8;
+  --accent:#3b82f6;
+  --accent2:#10b981;
+  --danger:#ef4444;
+  --warn:#f59e0b;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.stApp{ background:var(--bg); color:var(--text); }
+section[data-testid="stSidebar"]{ background:var(--surface)!important; border-right:1px solid var(--border); }
+
+.hero{
+  background: radial-gradient(ellipse at 80% 40%, rgba(59,130,246,.18), transparent 55%),
+              linear-gradient(135deg, #0f1f3d 0%, #0b0f1a 65%, #0d1f35 100%);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:1.6rem 1.8rem;
+  margin: 0 0 1.2rem 0;
+}
+.hero h1{ margin:0; letter-spacing:-.02em; }
+.hero .tag{ font-family:var(--mono); font-size:.72rem; letter-spacing:.18em; color:var(--accent); text-transform:uppercase; }
+.hero .sub{ color:var(--muted); font-family:var(--mono); font-size:.82rem; margin-top:.4rem; }
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:1.0rem 1.1rem;
+}
+.kpi-row{ display:flex; gap:.8rem; flex-wrap:wrap; }
+.kpi{ flex:1; min-width:180px; position:relative; overflow:hidden; }
+.kpi:before{ content:""; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--accent); opacity:.9; }
+.kpi .label{ font-family:var(--mono); font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+.kpi .value{ font-size:1.55rem; font-weight:700; margin-top:.15rem; }
+.kpi .hint{ font-family:var(--mono); font-size:.72rem; color:rgba(148,163,184,.9); margin-top:.15rem; }
+
+.pill{
+  display:inline-block;
+  padding:.15rem .6rem;
+  border-radius:999px;
+  border:1px solid var(--border);
+  font-family:var(--mono);
+  font-size:.72rem;
+  color:var(--muted);
+  background:rgba(255,255,255,.02);
+}
+
+/* Inputs */
+.stTextInput input, .stNumberInput input, .stSelectbox [data-baseweb="select"]{
+  background:rgba(255,255,255,.03)!important;
+  border:1px solid var(--border)!important;
+  color:var(--text)!important;
+  border-radius:10px!important;
+  font-family:var(--mono)!important;
+}
+.stButton>button{
+  background:var(--accent)!important;
+  border:none!important;
+  border-radius:10px!important;
+  font-family:var(--mono)!important;
+  letter-spacing:.04em;
+}
+.stButton>button:hover{ opacity:.9; transform: translateY(-1px); }
+

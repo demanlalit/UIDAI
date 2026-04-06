@@ -1,0 +1,92 @@
+
+============================================================
+  TEST: modules/utils.py
+============================================================
+  [PASS] utils
+
+============================================================
+  TEST: modules/validator.py
+============================================================
+  [PASS] validator
+
+============================================================
+  TEST: modules/audit_logger.py
+============================================================
+  [PASS] audit_logger
+
+============================================================
+  TEST: modules/data_loader.py
+============================================================
+  Dataset: 131,520 rows, 13 cols, states=['Karnataka', 'Maharashtra', 'Rajasthan', 'Tamil Nadu', 'Uttar Pradesh']
+  [PASS] data_loader
+
+============================================================
+  TEST: modules/filter.py
+============================================================
+  Suggestions for 'Rajasthaan': ['Rajasthan']
+  [PASS] filter
+
+============================================================
+  TEST: modules/ai_search.py
+============================================================
+  [PASS] ai_search
+
+============================================================
+  TEST: modules/anomaly_detection.py
+============================================================
+  Z-score: 2 anomalies
+  IQR: 2 anomalies
+  IsolationForest: 2 anomalies
+  [PASS] anomaly_detection
+
+============================================================
+  TEST: modules/anomaly.py
+============================================================
+  detect_anomaly: 2 rows
+  [PASS] anomaly
+
+============================================================
+  TEST: modules/charts.py
+============================================================
+  [PASS] charts
+
+============================================================
+  TEST: modules/nl_query.py
+============================================================
+  [PASS] nl_query
+
+============================================================
+  TEST: modules/reports.py
+============================================================
+  build_pdf_report: 1,500 bytes
+  generate_report: 1,524 bytes
+  [PASS] reports
+
+============================================================
+  TEST: modules/consent.py
+============================================================
+  [PASS] consent
+
+============================================================
+  TEST: data/synthetic_data_generator.py
+============================================================
+  Generated 15 rows for 3-day test window
+  [PASS] synthetic_data_generator
+
+============================================================
+  FINAL SUMMARY
+============================================================
+  PASSED: 13/13
+    [OK] utils
+    [OK] validator
+    [OK] audit_logger
+    [OK] data_loader
+    [OK] filter
+    [OK] ai_search
+    [OK] anomaly_detection
+    [OK] anomaly
+    [OK] charts
+    [OK] nl_query
+    [OK] reports
+    [OK] consent
+    [OK] synthetic_data_generator

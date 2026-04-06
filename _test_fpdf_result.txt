@@ -1,0 +1,14 @@
+Page width: 210.0015555555555
+Left margin: 9.999999999999998
+Right margin: 9.999999999999998
+Effective width: 190.0015555555555
+epw: 190.0015555555555
+After title - x=200.0015555555555, y=20.0
+Before multi_cell - x=200.0015555555555, y=20.0, l_margin=9.999999999999998
+multi_cell(0, 7, ...) FAILED: Not enough horizontal space to render a single character
+After title2 - x=200.0015555555555, y=20.0
+Before cell2 - x=200.0015555555555, y=20.0
+multi_cell keyword FAILED: Not enough horizontal space to render a single character
+After title3 - x=9.999999999999998, y=20.0
+Before cell3 - x=9.999999999999998, y=20.0
+multi_cell with new_x/new_y succeeded!
